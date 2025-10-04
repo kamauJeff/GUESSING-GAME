@@ -1,0 +1,130 @@
+* {
+    
+    padding: .2rem;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(to right, #9c0b54, #d9e2ec);
+    height: 100vh;
+    font-weight: bolder;
+    
+}
+
+/* .game-wrapper {
+    background-color: #881313;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+} */
+
+.heading-section{
+    display: flex;
+    
+    justify-content: space-between;
+}
+
+.game-plays{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 10%;
+    height: 60%;
+}
+
+.game-body{
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.instructions{
+    height: 30%;
+    width: 40%;
+    align-items: center;
+}
+h1{
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+h2{
+    font-size: 18px;
+    color: #34495e;
+    margin-bottom: 20px;
+}
+.instruction {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #555;
+}
+input[type="number"]{
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+}
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #0e1011;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+button:hover {
+    background-color: #2980b9;
+}
+#feedback, #attempts{
+    font-size: 14px;
+    margin-top: 10px;
+    color: #333
+}
+.message-box {
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+.message-box:empty{
+    display: none;
+}
+.message-box.win{
+    background-color: #f39c12;
+    color: white;
+}
+.message-box.low{
+    background-color: #f39c12;
+    color: white;
+}
+.message-box.high{
+    background-color: #e74c3c;
+    color: white;
+}
+.new-game-btn {
+    font-size: 18px;
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid #34495e;
+    color: #34495e;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.new-game-btn:hover{
+    background-color: #34495e;
+    color: white;
+}

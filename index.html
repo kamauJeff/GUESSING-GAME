@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESSING GAME</title>
+    <style>
+        .right-align{
+            text-align: right;
+        }
+        
+        </style>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="game.js" defer></script>
+</head>
+<body>
+    <div >
+    <div class="heading-section">
+        <h1>NUMBER GUESSING GAME</h1>
+    <button id="newGameButton" class="new-game-btn">NEW GAME</button>
+    </div>
+    <div class="game-body">
+        <P class="instructions">Guess a number between 1 and 100</P>
+
+    <div class="game-plays">
+        <input type="number" id="guessInput" min="1" max="100" disabled>
+    <button id="submitGuess" class="center-align" disabled>Submit Guess</button>
+    </div>
+    </div>
+
+    <p id="feedback" class="message-box"></p>
+    <p id="attempts"></p>
+    <button id="restartGame" style="display:none;">Restart Game</button>
+</div>
+</body>
+</html>
