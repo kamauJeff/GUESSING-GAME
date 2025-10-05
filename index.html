@@ -21,13 +21,13 @@
     </div>
     <div class="game-body">
         <P class="instructions">Guess a number between 1 and 100</P>
-
     <div class="game-plays">
-        <input type="number" id="guessInput" min="1" max="100" disabled>
-    <button id="submitGuess" class="center-align" disabled>Submit Guess</button>
+        <input type="number" id="guessInput" placeholder="Enter your guess" min="1" max="100" disabled>
+    <button id="submitGuess" class="center-align"  onclick="checkGuess()" disabled>Submit Guess</button>
     </div>
     </div>
-
+    <div id="score">Score: 0</div>
+    <div class=""score-box"></div>
     <p id="feedback" class="message-box"></p>
     <p id="attempts"></p>
     <button id="restartGame" style="display:none;">Restart Game</button>
